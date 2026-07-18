@@ -1,0 +1,7 @@
+click
+jinja2
+flask
+requests
+openai
+pyyaml
+pytest

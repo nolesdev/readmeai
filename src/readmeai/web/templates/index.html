@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>readmeai - Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- Marked.js for markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1>📝 readmeai</h1>
+            <p>AI-Powered README Generator</p>
+
+            <div class="form-group">
+                <label for="path">Project Path</label>
+                <input type="text" id="path" value="." placeholder="/path/to/project">
+            </div>
+
+            <div class="form-group">
+                <label for="template">Template</label>
+                <select id="template">
+                    <option value="minimal">Minimal</option>
+                    <option value="standard" selected>Standard</option>
+                    <option value="full">Full</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="use_ai"> Use AI Enhancement
+                </label>
+            </div>
+
+            <button id="generate-btn">Generate README</button>
+            <button id="copy-btn" class="secondary">Copy Markdown</button>
+        </div>
+
+        <div class="preview-pane">
+            <div id="loading" class="hidden">Generating...</div>
+            <div id="preview-content"></div>
+        </div>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

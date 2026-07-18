@@ -1,0 +1,75 @@
+<div align="center">
+  <h1>{{ project.name }}</h1>
+  <p>{{ project.description }}</p>
+
+  {{ badges.license }}
+  {% for badge in badges.languages %}{{ badge }} {% endfor %}
+</div>
+
+## 📖 Table of Contents
+- [About](#about)
+- [Getting Started](#getting-started)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
+
+## 🚀 About
+
+{{ project.description }}
+
+**Built with:**
+{% for lang, pct in project.languages.items() %}
+- {{ lang }} ({{ pct }}%)
+{% endfor %}
+{% for fw in project.frameworks %}
+- {{ fw }}
+{% endfor %}
+
+## 🏁 Getting Started
+
+### Prerequisites
+{% if 'Python' in project.languages %}
+- Python 3.8+
+{% endif %}
+{% if 'JavaScript' in project.languages or 'TypeScript' in project.languages %}
+- Node.js 14+
+{% endif %}
+
+### Installation
+
+1. Clone the repository
+   ```bash
+   git clone {{ project.repo_url }}
+   cd {{ project.name }}
+   ```
+2. Install dependencies
+   ```bash
+   {% if 'Node.js' in project.frameworks %}npm install{% elif 'Python' in project.languages %}pip install -r requirements.txt{% else %}# TODO: Add install command{% endif %}
+   ```
+
+## 🛠 Usage
+
+{% if project.scripts %}
+Available scripts:
+{% for name, cmd in project.scripts.items() %}
+- `npm run {{ name }}`: {{ cmd }}
+{% endfor %}
+{% else %}
+```bash
+# Add usage examples here
+```
+{% endif %}
+
+## 🤝 Contributing
+
+Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+Distributed under the {{ project.license }} License. See `LICENSE` for more information.

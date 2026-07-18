@@ -1,0 +1,68 @@
+# {{ project.name }}
+
+{{ badges.license }} {% for badge in badges.languages %}{{ badge }} {% endfor %}
+
+> {{ project.description }}
+
+---
+
+## 📋 Table of Contents
+- [Overview](#overview)
+- [Features](#features)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Usage](#usage)
+- [Roadmap](#roadmap)
+- [Contributing](#contributing)
+- [License](#license)
+- [Contact](#contact)
+
+## 🔍 Overview
+{{ project.description }}
+
+## ✨ Features
+- [x] Feature 1
+- [x] Feature 2
+- [ ] Feature 3
+
+## 📁 Project Structure
+
+```
+{{ project.name }}/
+├── src/
+├── tests/
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+- List your prerequisites here
+
+### Installation
+```bash
+git clone {{ project.repo_url }}
+cd {{ project.name }}
+```
+
+## 💻 Usage
+
+```bash
+# Example usage
+```
+
+## 🛣 Roadmap
+
+- [ ] Add new feature
+- [ ] Improve documentation
+- [ ] Fix bugs
+
+## 🤝 Contributing
+
+See `CONTRIBUTING.md` for ways to get started.
+
+## 📄 License
+This project is licensed under the {{ project.license }} License.
+
+## 📧 Contact
+{{ project.author }} - Project Link: [{{ project.repo_url }}]({{ project.repo_url }})
